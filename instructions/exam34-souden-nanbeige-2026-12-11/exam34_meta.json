@@ -1,0 +1,17 @@
+{
+ "day": "2026-12-10",
+ "start": "2026-12-11 01:48:34",
+ "runs": 2,
+ "children": {
+  "蒼電": {
+   "sec": 109,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  }
+ },
+ "skipped": null,
+ "elapsed_sec": 109,
+ "end": "2026-12-11 01:50:22",
+ "finished_all": true
+}
