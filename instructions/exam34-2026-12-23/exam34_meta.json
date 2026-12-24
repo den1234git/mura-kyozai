@@ -1,0 +1,112 @@
+{
+ "day": "2026-12-23",
+ "start": "2026-12-23 23:00:28",
+ "runs": 2,
+ "children": {
+  "蒼電": {
+   "sec": 113,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "翠風": {
+   "sec": 40,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "青空": {
+   "sec": 34,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "磐礎": {
+   "sec": 44,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "星月": {
+   "sec": 63,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "神楽": {
+   "sec": 61,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "愛慧": {
+   "sec": 59,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "夕凪": {
+   "sec": 57,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "否問": {
+   "sec": 88,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "錬閃": {
+   "sec": 117,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "理明": {
+   "sec": 765,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "銀風": {
+   "sec": 30,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "巌": {
+   "sec": 488,
+   "ok": 24,
+   "error": 0,
+   "note": null
+  },
+  "文爺": {
+   "sec": 147,
+   "ok": 12,
+   "error": 0,
+   "note": null
+  }
+ },
+ "skipped": null,
+ "elapsed_sec": 1960,
+ "end": "2026-12-23 23:33:08",
+ "finished_all": true,
+ "bunji": {
+  "runs": 1,
+  "budget_min": 90,
+  "done": 12,
+  "total": 12,
+  "used_sec": 147,
+  "finished": true,
+  "stopped": false,
+  "chunks": [
+   {
+    "at": "2026-12-23 23:33:24",
+    "sec": 147,
+    "ok": 12,
+    "error": 0
+   }
+  ]
+ }
+}
